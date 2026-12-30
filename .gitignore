@@ -1,0 +1,11 @@
+dist/
+logs/
+*.exe
+*.bak
+*.log
+*.log.*
+pppoeguard.ini
+.vs/
+bin/
+obj/
+*.user
